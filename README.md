@@ -18,7 +18,7 @@ Hidden Messages explores this dual nature of digital media by using image data a
 
 The experiment connects computational processes with broader questions about visibility, communication, interpretation, and the information embedded within digital objects.
 
-## How It Works
+## How It Works 
 
 The program uses **least-significant-bit (LSB) steganography**.
 
